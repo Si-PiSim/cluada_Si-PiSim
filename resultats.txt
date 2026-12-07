@@ -1,0 +1,103 @@
+    nom    |  prenom  |         nom         
+-----------+----------+---------------------
+ Bouaziz   | Yanis    | Commercial
+ Da Silva  | Ines     | Commercial
+ Leroy     | Antoine  | Commercial
+ Meyer     | Clara    | Commercial
+ Renard    | Océane   | Commercial
+ Blanchard | Nicolas  | Comptabilité
+ Ferrari   | Giulia   | Comptabilité
+ Schmitt   | Hugo     | Comptabilité
+ Ben Salem | Mehdi    | Conseil
+ Diallo    | Aïssatou | Conseil
+ Garnier   | Thomas   | Conseil
+ Haddad    | Sarah    | Conseil
+ Kowalski  | Eva      | Conseil
+ Lefevre   | Julie    | Conseil
+ Marchetti | Paolo    | Conseil
+ Morel     | Lucas    | Conseil
+ Nguyen    | Linh     | Conseil
+ Petit     | Marc     | Conseil
+ Rousseau  | Camille  | Conseil
+ Traoré    | Fatou    | Conseil
+ Benali    | Nadia    | Data
+ Costa     | Rafael   | Data
+ Dubois    | Elise    | Data
+ Fontaine  | Chloé    | Data
+ Lambert   | Manon    | Data
+ Okonkwo   | David    | Data
+ Delcourt  | Anne     | Direction
+ Mansouri  | Karim    | Direction
+ Roy       | Amandine | IT
+ Toure     | Ibrahim  | IT
+ Vidal     | Margaux  | IT
+ Weber     | Julien   | IT
+ Girard    | Laura    | Ressources Humaines
+ Ndiaye    | Ousmane  | Ressources Humaines
+ Perrin    | Sophie   | Ressources Humaines
+(35 rows)
+
+         nom         | nombre_employes 
+---------------------+-----------------
+ Commercial          |               5
+ Comptabilité        |               3
+ Conseil             |              12
+ Data                |               6
+ Direction           |               2
+ IT                  |               4
+ Ressources Humaines |               3
+(7 rows)
+
+ chiffre_affaires_euros 
+------------------------
+   904.6000000000000000
+(1 row)
+
+  boisson   | nombre_tirages 
+------------+----------------
+ espresso   |            431
+ chocolat   |            418
+ allonge    |            411
+ cappuccino |            400
+ the        |            396
+(5 rows)
+
+    nom    |  prenom  | montant_depense_euros 
+-----------+----------+-----------------------
+ Petit     | Marc     |  143.1000000000000000
+ Weber     | Julien   |   28.1000000000000000
+ Diallo    | Aïssatou |   27.2000000000000000
+ Delcourt  | Anne     |   27.0000000000000000
+ Dubois    | Elise    |   26.9000000000000000
+ Da Silva  | Ines     |   24.8000000000000000
+ Blanchard | Nicolas  |   24.4000000000000000
+ Leroy     | Antoine  |   24.1000000000000000
+ Perrin    | Sophie   |   23.9000000000000000
+ Mansouri  | Karim    |   23.8000000000000000
+ Vidal     | Margaux  |   23.7000000000000000
+ Kowalski  | Eva      |   23.6000000000000000
+ Bouaziz   | Yanis    |   23.5000000000000000
+ Garnier   | Thomas   |   23.3000000000000000
+ Lambert   | Manon    |   23.0000000000000000
+ Haddad    | Sarah    |   22.8000000000000000
+ Rousseau  | Camille  |   22.8000000000000000
+ Lefevre   | Julie    |   22.5000000000000000
+ Okonkwo   | David    |   22.4000000000000000
+ Traoré    | Fatou    |   22.4000000000000000
+ Renard    | Océane   |   22.3000000000000000
+ Toure     | Ibrahim  |   22.3000000000000000
+ Girard    | Laura    |   22.3000000000000000
+ Nguyen    | Linh     |   21.9000000000000000
+ Fontaine  | Chloé    |   21.6000000000000000
+ Ferrari   | Giulia   |   20.9000000000000000
+ Morel     | Lucas    |   20.7000000000000000
+ Costa     | Rafael   |   20.6000000000000000
+ Marchetti | Paolo    |   20.0000000000000000
+ Roy       | Amandine |   19.5000000000000000
+ Schmitt   | Hugo     |   19.5000000000000000
+ Ndiaye    | Ousmane  |   19.0000000000000000
+ Benali    | Nadia    |   18.8000000000000000
+ Ben Salem | Mehdi    |   17.6000000000000000
+ Meyer     | Clara    |   14.3000000000000000
+(35 rows)
+
